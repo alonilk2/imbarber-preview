@@ -54,7 +54,7 @@ iframe{background:white;display:block;width:100%;height:100%;border:0}
 </div>
 </div>
 </header>
-<main><iframe title="הדמיה של אתר האקדמיה"></iframe></main>
+<main><iframe title="אתר המספרה והאקדמיה"></iframe></main>
 <script>
 const q=s=>document.querySelector(s);
 const buttons=[...document.querySelectorAll('[data-mode]')];
@@ -65,8 +65,8 @@ function paint(){
   mode=chosen.dataset.mode;
   waiting=true;
   buttons.forEach(el=>el.setAttribute('aria-pressed',el===chosen));
-  demo.title='הדמיית העיצוב '+chosen.textContent;
-  demo.src='./'+mode+'/?section='+encodeURIComponent(section.value);
+  demo.title='עיצוב '+chosen.textContent;
+  demo.src='./'+mode+'/?v=2&section='+encodeURIComponent(section.value);
 }
 buttons.forEach(b=>b.onclick=()=>{location.hash=b.dataset.mode});
 const jump=()=>!waiting && demo.contentWindow.postMessage({blueMode:mode,section:section.value},location.origin);
