@@ -66,7 +66,7 @@ function paint(){
   waiting=true;
   buttons.forEach(el=>el.setAttribute('aria-pressed',el===chosen));
   demo.title='עיצוב '+chosen.textContent;
-  demo.src='./'+mode+'/?v=5&section='+encodeURIComponent(section.value);
+  demo.src='./'+mode+'/?v=6&section='+encodeURIComponent(section.value);
 }
 buttons.forEach(b=>b.onclick=()=>{location.hash=b.dataset.mode});
 const jump=()=>!waiting && demo.contentWindow.postMessage({blueMode:mode,section:section.value},location.origin);
