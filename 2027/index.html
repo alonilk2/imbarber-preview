@@ -4,17 +4,17 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:,">
-<title>מבלייב · שלוש חלופות בכחול המותג</title>
+<title>מבלייב · המספרה, טיפולי הפנים והאקדמיה</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:#dfe4ea;color:#101621;font:15px Arial,sans-serif}
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:#f1eadc;color:#101621;font:15px Arial,sans-serif}
 button,select{font:inherit;color:inherit;font-weight:600;background:transparent;cursor:pointer;border:0;min-height:39px;padding:7px 13px;border-radius:6px}
 button:focus-visible,select:focus-visible{outline:3px solid #007fe3}
 header,nav,button,.sizes,header div{display:flex;align-items:center;gap:10px}
-header{justify-content:space-between;gap:12px;padding:10px 2vw;background:white;border-bottom:1px solid #d6dce2}
+header{justify-content:space-between;gap:12px;padding:10px 2vw;background:#faf7ef;border-bottom:1px solid #d6dce2}
 header strong{display:flex;align-items:center;gap:10px}
 code{font:13px Consolas,monospace;color:#364b60}
-nav,.sizes{gap:3px;padding:3px;background:#f0f2f5;border-radius:9px}
+nav,.sizes{gap:3px;padding:3px;background:#ebe3d4;border-radius:9px}
 button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #21283a23}
 button:hover{background:#fff9}
 button[data-mode]{white-space:nowrap}
@@ -38,7 +38,7 @@ iframe{background:white;display:block;width:100%;height:100%;border:0}
 </style></head>
 <body>
 <header>
-<strong><i></i>כחול המותג <code dir="ltr">#007FE3</code></strong>
+<strong><i></i>שמנת וכחול <code dir="ltr">#FAF7EF</code></strong>
 <nav aria-label="בחירת עיצוב">
  <button data-mode="full"><i></i>כחול מלא</button>
  <button data-mode="split"><i></i>קו התפר</button>
@@ -46,7 +46,7 @@ iframe{background:white;display:block;width:100%;height:100%;border:0}
 </nav>
 <div>
 <select id="section" aria-label="מעבר למקטע">
- <option value="top">פתיחה</option><option value="courses">מסלולים</option><option value="bio">על עידן</option><option value="work">גלריה</option><option value="contact">יצירת קשר</option>
+ <option value="top">פתיחה</option><option value="facials">טיפולי פנים</option><option value="barber">המספרה</option><option value="courses">האקדמיה</option><option value="bio">על עידן</option><option value="work">גלריה</option><option value="contact">יצירת קשר</option>
 </select>
 <div class="sizes">
 <button id="desktop" aria-label="תצוגת מחשב" title="תצוגת מחשב" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></button>
@@ -66,7 +66,7 @@ function paint(){
   waiting=true;
   buttons.forEach(el=>el.setAttribute('aria-pressed',el===chosen));
   demo.title='עיצוב '+chosen.textContent;
-  demo.src='./'+mode+'/?v=3&section='+encodeURIComponent(section.value);
+  demo.src='./'+mode+'/?v=4&section='+encodeURIComponent(section.value);
 }
 buttons.forEach(b=>b.onclick=()=>{location.hash=b.dataset.mode});
 const jump=()=>!waiting && demo.contentWindow.postMessage({blueMode:mode,section:section.value},location.origin);
